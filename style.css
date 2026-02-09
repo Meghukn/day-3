@@ -1,0 +1,31 @@
+body {
+  font-family: Arial, sans-serif;
+  padding: 20px;
+  background-color: rgb(216, 222, 225);
+}
+
+header {
+  text-align: center;
+  margin-bottom: 30px;
+  background-color: rgb(117, 193, 207);
+  padding: 10px;
+}
+
+.controls {
+  margin-bottom: 20px;
+}
+
+button {
+  background-color: rgb(50, 142, 158);
+  color: white;
+  margin-right: 10px;
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+.car {
+  border: 2px inset saddlebrown;
+  padding: 12px;
+  margin-bottom: 12px;
+  border-radius: 4px;
+}
